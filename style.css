@@ -368,6 +368,16 @@ h1 .highlight {
   color: #00ff99;
   border-color: rgba(0, 255, 153, 0.2);
 }
+.tag-node {
+  background: rgba(104, 160, 99, 0.1);
+  color: #68a063;
+  border: 1px solid rgba(104, 160, 99, 0.3);
+}
+.tag-sqlite {
+  background: rgba(76, 166, 216, 0.1);
+  color: #4ca6d8;
+  border: 1px solid rgba(76, 166, 216, 0.3);
+}
 .tag-postgres {
   background: rgba(51, 103, 145, 0.12);
   color: #336791;
