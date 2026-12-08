@@ -4,273 +4,210 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lucas | Portfólio</title>
+  <title>Lucas Assmann | Desenvolvedor full stack</title>
+  <meta name="description"
+    content="Portfólio de Lucas Assmann, desenvolvedor full stack em formação. Projetos com TypeScript, React, Next.js, NestJS e PostgreSQL." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lucas-portfolio-app.vercel.app/" />
+  <meta property="og:title" content="Lucas Assmann | Desenvolvedor full stack" />
+  <meta property="og:description"
+    content="Aplicações do banco de dados à tela, com TypeScript, React, Next.js e NestJS. Procurando a primeira vaga como desenvolvedor." />
+  <meta property="og:image" content="https://lucas-portfolio-app.vercel.app/images/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
   <link rel="icon" href="/images/favicon.png" type="image/png">
 </head>
 
 <body>
-  <nav>
-    <div class="nav-inner">
-      <a href="#hero" class="logo">&lt;<span>Lucas</span>/&gt;</a>
-      <ul>
-        <li><a href="#about">Sobre</a></li>
-        <li><a href="#portfolio">Projetos</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contato</a></li>
-      </ul>
-    </div>
-  </nav>
+  <a class="skip" href="#projetos">Pular para os projetos</a>
 
-  <div class="wrapper">
-    <section id="hero">
-      <div class="hero-inner">
-        <h1>
-          Olá,<br />
-          <span class="dim">Sou o</span>
-          <span class="highlight">Lucas</span>
-        </h1>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#topo" class="logo">Lucas Assmann</a>
+      <nav aria-label="Seções">
+        <ul>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#ferramentas">Ferramentas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="status"><span class="status-dot" aria-hidden="true"></span>Procurando a primeira vaga como desenvolvedor</p>
+        <h1>Lucas Assmann</h1>
         <p class="hero-desc">
-          Desenvolvedor em formação em Ciência da Computação. Focado em código limpo,
-          arquitetura consistente e construção de aplicações completas, do
-          backend ao frontend.
+          Desenvolvedor full stack em formação. Construo aplicações do banco de dados à tela, com
+          TypeScript, React, Next.js e NestJS.
         </p>
         <div class="hero-actions">
-          <a href="#portfolio" class="btn btn-primary">Ver projetos</a>
-          <a href="#contact" class="btn btn-outline">Contato</a>
+          <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+          <a href="mailto:lucas.edu.assmann@gmail.com" class="btn btn-secondary">Mandar um e-mail</a>
         </div>
-        <div class="hero-number">&lt;/&gt;</div>
+        <p class="hero-links">
+          <a href="https://github.com/lucas-assmann" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/LucasAssmann" target="_blank" rel="noreferrer">LinkedIn</a>
+        </p>
       </div>
+      <img class="hero-photo" src="images/profile-picture.jpg" alt="Foto de Lucas Assmann" width="420"
+        height="520" />
     </section>
 
-    <section id="about">
-      <p class="section-label reveal">01. sobre mim</p>
-      <h2 class="section-title reveal">
-        Quem sou <span class="dim">eu?</span>
-      </h2>
-      <div class="about-grid">
-        <div class="about-photo reveal">
-          <div class="photo-frame">
-            <img src="images/profile-picture.jpg" alt="Foto de perfil" />
+    <section id="projetos" class="section container">
+      <h2>Projetos</h2>
+
+      <article class="project">
+        <a class="project-shot" href="https://newest-app.vercel.app/" target="_blank" rel="noreferrer"
+          tabindex="-1">
+          <img src="images/newest-app.png" alt="Página inicial do Newest" width="1366" height="800"
+            loading="lazy" />
+        </a>
+        <div class="project-body">
+          <h3>Newest</h3>
+          <p class="project-lead">
+            Rede social de publicações: posts com imagens, comentários, curtidas, @menções e notificações em
+            tempo real.
+          </p>
+          <ul class="project-points">
+            <li>API em NestJS com Prisma e PostgreSQL; front em Next.js com React Query</li>
+            <li>Notificações que chegam na hora, sem recarregar a página (Server-Sent Events)</li>
+            <li>Imagens enviadas direto ao Cloudinary e verificadas por moderação automática</li>
+            <li>330 testes automatizados (Jest e Vitest) rodando no CI a cada push</li>
+          </ul>
+          <ul class="stack" aria-label="Tecnologias">
+            <li>TypeScript</li><li>Next.js</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>Tailwind CSS</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://newest-app.vercel.app/" class="btn btn-primary" target="_blank" rel="noreferrer">Abrir o app</a>
+            <a href="https://github.com/lucas-assmann/Newest" class="btn btn-secondary" target="_blank"
+              rel="noreferrer">Ver o código</a>
           </div>
         </div>
-        <div class="about-text reveal">
-          <p>
-            Sou do Brasil e estou no 2º semestre de <strong>Ciência da Computação na Unisc</strong>.
-            Aprendi a base de desenvolvimento web na <strong>Formação Explorer, da Rocketseat</strong>, que concluí
-            em 2025.
+      </article>
+
+      <article class="project">
+        <a class="project-shot" href="https://foodexplorer-front-end-rocket.netlify.app/" target="_blank"
+          rel="noreferrer" tabindex="-1">
+          <img src="images/foodexplorer-app.png" alt="Tela inicial do Food Explorer" width="1280" height="720"
+            loading="lazy" />
+        </a>
+        <div class="project-body">
+          <h3>Food Explorer</h3>
+          <p class="project-lead">
+            Cardápio digital de restaurante. Projeto final da Rocketseat, reformulado por inteiro para mostrar
+            minha evolução.
           </p>
-          <p>
-            Meu primeiro trabalho com código foi em 2024, como freelancer no front-end de um projeto web. Depois, fui jovem aprendiz no suporte de TI de uma rede de postos. Hoje faço estágio de
-            suporte ao cliente na Awise, uma empresa de ERP, onde investigo erros na emissão de notas fiscais.
-          </p>
-          <p>
-            Sou curioso e gosto de entender como uma ferramenta funciona por dentro antes de usá-la. Nos meus
-            projetos, trabalho do banco de dados à tela, principalmente com <strong>TypeScript, React, Next.js,
+          <ul class="project-points">
+            <li>Carrinho, pedidos, favoritos e pagamento simulado</li>
+            <li>Segurança revisada: segredo do JWT obrigatório, validação das rotas e upload só de imagens</li>
+            <li>API organizada em camadas (rotas, regras e acesso ao banco)</li>
+            <li>49 testes de integração nas rotas da API</li>
+          </ul>
+          <ul class="stack" aria-label="Tecnologias">
+            <li>React</li><li>Node.js</li><li>Express</li><li>Knex</li><li>SQLite</li><li>styled-components</li>
+          </ul>
+          <div class="project-actions">
+            <a href="https://foodexplorer-front-end-rocket.netlify.app/" class="btn btn-primary" target="_blank"
+              rel="noreferrer">Abrir o app</a>
+            <a href="https://github.com/lucas-assmann/FoodExplorer" class="btn btn-secondary" target="_blank"
+              rel="noreferrer">Ver o código</a>
+          </div>
+          <p class="project-note">A API fica num plano gratuito: o primeiro acesso pode levar até um minuto.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="sobre" class="section container about">
+      <h2>Sobre</h2>
+      <div class="about-text">
+        <p>
+          Sou do Brasil e estou no 2º semestre de <strong>Ciência da Computação na Unisc</strong>.
+          Aprendi a base de desenvolvimento web na <strong>Formação Explorer, da Rocketseat</strong>, que concluí
+          em 2025.
+        </p>
+        <p>
+          Meu primeiro trabalho com código foi em 2024, como freelancer no front-end de um projeto web. Depois, fui
+          jovem aprendiz no suporte de TI de uma rede de postos. Hoje faço estágio de suporte ao cliente na Awise,
+          uma empresa de ERP, onde investigo erros na emissão de notas fiscais.
+        </p>
+        <p>
+          Sou curioso e gosto de entender como uma ferramenta funciona por dentro antes de usá-la. Nos meus
+          projetos, trabalho do banco de dados à tela, principalmente com <strong>TypeScript, React, Next.js,
             NestJS, Prisma e PostgreSQL</strong>. Cuido de autenticação com JWT, validação de dados, testes
-            automatizados e deploy na Vercel e no Render.
-          </p>
-          <p>
-            Agora procuro minha <strong>primeira vaga como desenvolvedor</strong>. Tenho inglês intermediário e
-            quero, no futuro, trabalhar em inglês. Fora do trabalho, minha paixão é desenvolvimento de jogos.
-          </p>
-        </div>
-        <div class="about-stats reveal">
-          <div class="stat-item">
-            <div class="stat-num">2</div>
-            <div class="stat-label">Projetos no ar</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">Buscando</div>
-            <div class="stat-label">a primeira vaga como dev</div>
-          </div>
-          <div class="stat-item">
-            <div class="stat-num">Sempre</div>
-            <div class="stat-label">à procura de evoluir</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="portfolio">
-      <p class="section-label reveal">02. projetos</p>
-      <h2 class="section-title reveal">
-        Projetos <span class="dim">feitos.</span>
-      </h2>
-      <div class="projects-grid">
-        <div class="project-card reveal">
-          <div class="project-thumb"><img src="/images/newest-app.png" alt="newest-app"></div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="tag tag-nestjs">NESTJS</span>
-              <span class="tag tag-nextjs">NEXTJS</span>
-              <span class="tag tag-ws">PRISMA</span>
-              <span class="tag tag-postgres">POSTGRESQL</span>
-            </div>
-            <h3 class="project-name">Newest App</h3>
-            <p class="project-desc">
-              Aplicação full stack com arquitetura modular em NestJS e frontend em Next.js. API estruturada com
-              separação clara de camadas, modelagem tipada com Prisma e integração consistente entre backend e frontend.
-            </p>
-            <div class="project-links">
-              <a href="https://newest-app.vercel.app/" class="project-link" target="_blank">Aplicação</a>
-              <a href="https://github.com/lucas-assmann/Newest" class="project-link" target="_blank">Repositório</a>
-            </div>
-          </div>
-        </div>
-        <div class="project-card reveal">
-          <div class="project-thumb"><img src="/images/foodexplorer-app.png" alt="foodexplorer-app"></div>
-          <div class="project-body">
-            <div class="project-tags">
-              <span class="tag tag-node">NODE.JS</span>
-              <span class="tag tag-ws">EXPRESS</span>
-              <span class="tag tag-react">REACT</span>
-              <span class="tag tag-sqlite">SQLITE</span>
-            </div>
-            <h3 class="project-name">Food Explorer</h3>
-            <p class="project-desc">
-              Cardápio digital de restaurante com API em Express e frontend em React. Projeto final da Rocketseat
-              reformulado por inteiro: segurança, testes automatizados, carrinho, pedidos, favoritos e pagamento simulado.
-            </p>
-            <div class="project-links">
-              <a href="https://foodexplorer-front-end-rocket.netlify.app/" class="project-link" target="_blank">Aplicação</a>
-              <a href="https://github.com/lucas-assmann/FoodExplorer" class="project-link" target="_blank">Repositório</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <p class="section-label reveal">03. skills</p>
-      <h2 class="section-title reveal">
-        O que <span class="dim">uso.</span>
-      </h2>
-      <div class="skills-grid">
-        <div class="skill-card reveal">
-          <div class="skill-card-header">
-            <img src="/images/typescript.png" alt="typescript">
-            <span class="skill-name">TypeScript</span>
-          </div>
-          <p class="skill-desc">
-            Tipagem estática que garante contratos sólidos entre frontend e
-            backend, reduzindo bugs em runtime.
-          </p>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-card-header">
-            <img src="/images/nextjs.png" alt="nextjs">
-            <span class="skill-name">Next.js</span>
-          </div>
-          <p class="skill-desc">
-            Framework React para aplicações full stack com SSR, rotas de API e
-            otimizações de performance out-of-the-box.
-          </p>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-card-header">
-            <img src="/images/nestjs.png" alt="nestjs">
-            <span class="skill-name">NestJS</span>
-          </div>
-          <p class="skill-desc">
-            Framework Node.js com arquitetura modular e injeção de
-            dependências para APIs escaláveis e bem estruturadas.
-          </p>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-card-header">
-            <img src="/images/prism.png" alt="prisma">
-            <span class="skill-name">Prisma</span>
-          </div>
-          <p class="skill-desc">
-            ORM moderno com tipagem automática e migrações declarativas para
-            modelagem eficiente de banco de dados.
-          </p>
-        </div>
-
-        <div class="skill-card reveal">
-          <div class="skill-card-header">
-            <img src="/images/React-Query.svg" alt="reactquery">
-            <span class="skill-name">React Query</span>
-          </div>
-          <p class="skill-desc">
-            Gerenciamento de estado assíncrono com cache, sincronização e
-            revalidação automática de dados do servidor.
-          </p>
-        </div>
-        <div class="skill-card reveal">
-  <div class="skill-card-header">
-    <img src="/images/postgre.png" alt="postgresql">
-    <span class="skill-name">PostgreSQL</span>
-  </div>
-
-  <p class="skill-desc">
-    Banco de dados relacional robusto utilizado para modelagem estruturada,
-    consultas eficientes e persistência segura de dados.
-  </p>
-</div>
-
-<div class="skill-card reveal">
-  <div class="skill-card-header">
-    <img src="/images/TailwindCSS.png" alt="tailwindcss">
-    <span class="skill-name">Tailwind CSS</span>
-  </div>
-
-  <p class="skill-desc">
-    Framework utility-first para construção de interfaces modernas,
-    responsivas e consistentes com alta produtividade.
-  </p>
-</div>
-
-<div class="skill-card reveal">
-  <div class="skill-card-header">
-    <img src="/images/Git-Icon-1788C.png" alt="git">
-    <span class="skill-name">Git</span>
-  </div>
-
-  <p class="skill-desc">
-    Controle de versão distribuído utilizado para gerenciamento de código,
-    colaboração e organização do fluxo de desenvolvimento.
-  </p>
-</div>
-      </div>
-    </section>
-
-    <section id="contact">
-      <div class="contact-inner">
-        <p class="section-title-mono reveal">
-          Obrigado
-          <span style="color: var(--muted)">por chegar até aqui</span>
+          automatizados e deploy na Vercel e no Render.
         </p>
-        <p class="contact-desc reveal">
-          Se você leu até o final e se interessou, te convido a dar uma olhada
-          nas minhas redes sociais ou entrar em contato diretamente pelo
-          e-mail.
+        <p>
+          Agora procuro minha <strong>primeira vaga como desenvolvedor</strong>. Tenho inglês intermediário e
+          quero, no futuro, trabalhar em inglês. Fora do trabalho, minha paixão é desenvolvimento de jogos.
         </p>
-        <a href="mailto:lucas.edu.assmann@gmail.com" class="contact-email reveal">lucas.edu.assmann@gmail.com</a>
-        <div class="contact-socials reveal">
-          <a href="https://github.com/lucas-assmann" class="social-link"><img src="/images/github.png" alt="github" /></a>
-          <a href="https://www.linkedin.com/in/LucasAssmann" class="social-link"><img src="/images/linkedin.png"
-              alt="linkedin" /></a>
+      </div>
+    </section>
+
+    <section id="ferramentas" class="section container">
+      <h2>Ferramentas</h2>
+      <p class="section-lead">O que usei e onde.</p>
+      <div class="tools">
+        <div class="tool-group">
+          <h3>Front-end</h3>
+          <dl>
+            <div><dt>React</dt><dd>Newest e Food Explorer</dd></div>
+            <div><dt>Next.js</dt><dd>Newest, com App Router</dd></div>
+            <div><dt>TypeScript</dt><dd>Newest, do banco à tela</dd></div>
+            <div><dt>React Query</dt><dd>Newest: cache, listas paginadas e curtida instantânea</dd></div>
+            <div><dt>Tailwind CSS</dt><dd>Newest</dd></div>
+            <div><dt>styled-components</dt><dd>Food Explorer</dd></div>
+          </dl>
+        </div>
+        <div class="tool-group">
+          <h3>Back-end e banco</h3>
+          <dl>
+            <div><dt>NestJS</dt><dd>API do Newest</dd></div>
+            <div><dt>Node.js e Express</dt><dd>API do Food Explorer</dd></div>
+            <div><dt>Prisma e PostgreSQL</dt><dd>Newest, com migrations</dd></div>
+            <div><dt>Knex e SQLite</dt><dd>Food Explorer</dd></div>
+            <div><dt>JWT</dt><dd>Login nos dois projetos</dd></div>
+            <div><dt>Zod</dt><dd>Validação das rotas do Newest</dd></div>
+          </dl>
+        </div>
+        <div class="tool-group">
+          <h3>Testes e entrega</h3>
+          <dl>
+            <div><dt>Jest</dt><dd>API do Newest e do Food Explorer</dd></div>
+            <div><dt>Vitest e Testing Library</dt><dd>Front do Newest</dd></div>
+            <div><dt>GitHub Actions</dt><dd>Lint, testes e build a cada push no Newest</dd></div>
+            <div><dt>Vercel, Render e Netlify</dt><dd>Deploy dos dois projetos</dd></div>
+            <div><dt>Git</dt><dd>Todos os projetos</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <footer>
-      <p>© 2026 — Feito com ❤️ por Lucas</p>
-      <p>
-        <a href="https://www.linkedin.com/in/LucasAssmann" target="_blank">Lucas Assmann</a>
+    <section id="contato" class="section container contact">
+      <h2>Obrigado por chegar até aqui.</h2>
+      <p class="section-lead">
+        Se você se interessou, me mande um e-mail ou dê uma olhada nas minhas redes.
       </p>
-    </footer>
-  </div>
+      <a href="mailto:lucas.edu.assmann@gmail.com" class="contact-email">lucas.edu.assmann@gmail.com</a>
+      <p class="contact-links">
+        <a href="https://github.com/lucas-assmann" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/LucasAssmann" target="_blank" rel="noreferrer">LinkedIn</a>
+      </p>
+    </section>
+  </main>
 
-  <script src="script.js"></script>
+  <footer class="container footer">
+    <p>© 2026 Lucas Assmann</p>
+    <p><a href="https://github.com/lucas-assmann/Portfolio" target="_blank" rel="noreferrer">Código deste site</a></p>
+  </footer>
 </body>
 
 </html>
