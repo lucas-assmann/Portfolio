@@ -246,12 +246,18 @@ h2 {
   display: flex;
   flex-direction: column;
   flex: 1;
-  padding: 1.5rem 1.75rem 1.75rem;
+  padding: 1.25rem 1.5rem 1.5rem;
 }
 
 .project-actions {
   margin-top: auto;
-  padding-top: 1.5rem;
+  padding-top: 1.25rem;
+}
+
+.project-actions .btn {
+  height: 2.5rem;
+  padding-inline: 1.15rem;
+  font-size: 0.93rem;
 }
 
 .project-shot {
@@ -263,7 +269,7 @@ h2 {
 
 .project-shot img {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 2 / 1;
   object-fit: cover;
   object-position: top;
   transition: transform 0.4s ease;
@@ -276,23 +282,27 @@ h2 {
 h3 {
   font-family: var(--display);
   font-weight: 700;
-  font-size: 1.6rem;
+  font-size: 1.35rem;
   letter-spacing: -0.02em;
   line-height: 1.15;
 }
 
 .project-lead {
-  margin-top: 0.5rem;
+  margin-top: 0.35rem;
+  font-size: 0.97rem;
+  color: #d4d4d4;
 }
 
 .project-points {
-  margin-top: 1.25rem;
+  margin-top: 0.85rem;
   padding-left: 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
   color: var(--muted);
 }
 
 .project-points li + li {
-  margin-top: 0.35rem;
+  margin-top: 0.2rem;
 }
 
 .project-points li::marker {
@@ -303,38 +313,86 @@ h3 {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem;
-  margin-top: 1.25rem;
+  margin-top: 1rem;
   list-style: none;
 }
 
 .stack li {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 500;
-  padding: 0.2rem 0.65rem;
+  padding: 0.15rem 0.6rem;
   border-radius: 999px;
   background: var(--chip);
   color: #d4d4d4;
 }
 
 .project-note {
-  margin-top: 0.9rem;
-  font-size: 0.9rem;
+  margin-top: 0.85rem;
+  font-size: 0.82rem;
   color: var(--muted);
 }
 
 /* Sobre */
 .about {
   display: grid;
-  grid-template-columns: 1fr 2fr;
+  grid-template-columns: 1.25fr 1fr;
   gap: 3rem;
-}
-
-.about-text p + p {
-  margin-top: 1.1rem;
+  align-items: start;
+  margin-top: 2rem;
 }
 
 .about-text {
-  max-width: 40rem;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #d4d4d4;
+}
+
+.about-text strong {
+  color: var(--ink);
+}
+
+.about-text p + p {
+  margin-top: 1.25rem;
+}
+
+.about-facts {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 1.5rem 1.75rem;
+}
+
+.about-facts h3 {
+  font-size: 1.05rem;
+  color: var(--muted);
+  font-family: var(--body);
+  font-weight: 600;
+  letter-spacing: 0;
+}
+
+.about-facts h3 + ul {
+  margin-top: 0.5rem;
+}
+
+.about-facts ul + h3 {
+  margin-top: 1.5rem;
+}
+
+.about-facts ul {
+  list-style: none;
+}
+
+.about-facts li {
+  display: flex;
+  flex-direction: column;
+  padding-block: 0.6rem;
+  border-top: 1px solid var(--line);
+}
+
+.about-facts li span {
+  font-size: 0.92rem;
+  color: var(--muted);
+  line-height: 1.45;
 }
 
 /* Ferramentas */
