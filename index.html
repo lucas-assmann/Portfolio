@@ -33,7 +33,7 @@
         <ul>
           <li><a href="#projetos">Projetos</a></li>
           <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#ferramentas">Ferramentas</a></li>
+          <li><a href="#ferramentas">Tecnologias</a></li>
           <li><a href="#contato">Contato</a></li>
         </ul>
       </nav>
@@ -124,36 +124,75 @@
       <div class="about">
         <div class="about-text">
           <p>
-            Sou curioso e gosto de entender como uma ferramenta funciona por dentro antes de usá-la. Nos meus
-            projetos, trabalho do banco de dados à tela, principalmente com <strong>TypeScript, React, Next.js,
-            NestJS, Prisma e PostgreSQL</strong>. Cuido de autenticação com JWT, validação de dados, testes
-            automatizados e deploy na Vercel e no Render.
+            Estudo <strong>Ciência da Computação na Unisc</strong> e sou desenvolvedor full stack em formação.
+            Aprendi a base de desenvolvimento web na <strong>Formação Explorer, da Rocketseat</strong>, que concluí
+            em 2025, e desde então construo aplicações completas, do banco de dados à tela.
           </p>
           <p>
-            Agora procuro minha <strong>primeira vaga como desenvolvedor</strong>. Tenho inglês intermediário e
-            quero, no futuro, trabalhar em inglês. Fora do trabalho, minha paixão é desenvolvimento de jogos.
+            Sou curioso e gosto de entender como uma ferramenta funciona por dentro antes de usá-la. Nos meus
+            projetos, trabalho principalmente com <strong>TypeScript, React, Next.js, NestJS, Prisma e
+            PostgreSQL</strong>. Cuido de autenticação com JWT, validação de dados, testes automatizados e deploy
+            na Vercel e no Render.
+          </p>
+          <p>
+            Meu primeiro trabalho com código foi em 2024, como freelancer no front-end de um projeto web. Depois
+            fui jovem aprendiz no suporte de TI de uma rede de postos, e hoje faço estágio de suporte ao cliente
+            numa empresa de ERP, onde investigo erros na emissão de notas fiscais.
+          </p>
+          <p>
+            Quero evoluir como engenheiro de software, aprofundando arquitetura de sistemas, estruturas de dados
+            e otimização de performance. Tenho inglês intermediário e quero, no futuro, trabalhar em inglês. Fora
+            do trabalho, minha paixão é desenvolvimento de jogos.
           </p>
         </div>
         <div class="about-facts">
-          <h3>Formação</h3>
-          <ul>
-            <li><strong>Ciência da Computação</strong><span>Unisc, cursando o 2º semestre</span></li>
-            <li><strong>Formação Explorer</strong><span>Rocketseat, concluída em 2025</span></li>
-          </ul>
           <h3>Experiência</h3>
-          <ul>
-            <li><strong>Estágio em suporte ao cliente</strong><span>Awise, empresa de ERP. Investigo erros na emissão de notas fiscais</span></li>
-            <li><strong>Jovem aprendiz em suporte de TI</strong><span>Rede de postos</span></li>
-            <li><strong>Freelancer front-end</strong><span>Primeiro trabalho com código, em 2024</span></li>
-          </ul>
+          <ol class="timeline">
+            <li>
+              <span class="when">Out. 2026 – hoje</span>
+              <strong>Estágio em suporte ao cliente</strong>
+              <span>Empresa de ERP. Análise de erros na emissão de notas fiscais</span>
+            </li>
+            <li>
+              <span class="when">Jan. – ago. 2026</span>
+              <strong>Jovem aprendiz em suporte de TI</strong>
+              <span>Rede de postos de combustível</span>
+            </li>
+            <li>
+              <span class="when">2024</span>
+              <strong>Desenvolvedor front-end freelancer</strong>
+              <span>Primeiro trabalho com código, num projeto web</span>
+            </li>
+          </ol>
+          <h3>Formação</h3>
+          <ol class="timeline">
+            <li>
+              <span class="when">Em curso</span>
+              <strong>Ciência da Computação</strong>
+              <span>Unisc, 2º semestre</span>
+            </li>
+            <li>
+              <span class="when">2025</span>
+              <strong>Formação Explorer</strong>
+              <span>Rocketseat</span>
+            </li>
+          </ol>
         </div>
       </div>
     </section>
 
     <section id="ferramentas" class="section container">
-      <h2>Ferramentas</h2>
-      <p class="section-lead">O que usei e onde.</p>
-      <div class="tools">
+      <h2>Tecnologias</h2>
+      <p class="section-lead">Cada tecnologia está ligada aos projetos em que a usei. Passe o mouse ou toque em uma para ver onde.</p>
+
+      <div class="graph" data-graph hidden>
+        <svg class="graph-svg" viewBox="0 0 1000 600" role="img" aria-labelledby="graph-title">
+          <title id="graph-title">Tecnologias ligadas aos projetos Newest e Food Explorer</title>
+        </svg>
+        <p class="graph-caption" aria-live="polite">Passe o mouse ou toque em uma tecnologia.</p>
+      </div>
+
+      <div class="tools" data-tools-list>
         <div class="tool-group">
           <h3>Front-end</h3>
           <dl>
@@ -162,7 +201,7 @@
             <div><dt>TypeScript</dt><dd>Newest, do banco à tela</dd></div>
             <div><dt>React Query</dt><dd>Newest: cache, listas paginadas e curtida instantânea</dd></div>
             <div><dt>Tailwind CSS</dt><dd>Newest</dd></div>
-            <div><dt>styled-components</dt><dd>Food Explorer</dd></div>
+            <div><dt>Vite e styled-components</dt><dd>Food Explorer</dd></div>
           </dl>
         </div>
         <div class="tool-group">
@@ -180,7 +219,7 @@
           <h3>Testes e entrega</h3>
           <dl>
             <div><dt>Jest</dt><dd>API do Newest e do Food Explorer</dd></div>
-            <div><dt>Vitest e Testing Library</dt><dd>Front do Newest</dd></div>
+            <div><dt>Vitest</dt><dd>Front do Newest</dd></div>
             <div><dt>GitHub Actions</dt><dd>Lint, testes e build a cada push no Newest</dd></div>
             <div><dt>Vercel, Render e Netlify</dt><dd>Deploy dos dois projetos</dd></div>
             <div><dt>Git</dt><dd>Todos os projetos</dd></div>
@@ -189,16 +228,37 @@
       </div>
     </section>
 
-    <section id="contato" class="section container contact">
-      <h2>Obrigado por chegar até aqui.</h2>
-      <p class="section-lead">
-        Se você se interessou, me mande um e-mail ou dê uma olhada nas minhas redes.
-      </p>
-      <a href="mailto:lucas.edu.assmann@gmail.com" class="contact-email">lucas.edu.assmann@gmail.com</a>
-      <p class="contact-links">
-        <a href="https://github.com/lucas-assmann" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/LucasAssmann" target="_blank" rel="noreferrer">LinkedIn</a>
-      </p>
+    <section id="contato" class="section container">
+      <div class="contact">
+        <div class="contact-text">
+          <h2>Vamos conversar?</h2>
+          <p class="section-lead">
+            Obrigado por chegar até aqui. Se quiser falar sobre uma vaga ou sobre algum dos projetos, o jeito mais
+            rápido é por e-mail.
+          </p>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <a class="contact-item" href="mailto:lucas.edu.assmann@gmail.com">
+              <img src="https://cdn.simpleicons.org/gmail/e5e5e5" alt="" width="22" height="22" />
+              <span><strong>E-mail</strong><span>lucas.edu.assmann@gmail.com</span></span>
+            </a>
+            <button class="copy" type="button" hidden data-copy="lucas.edu.assmann@gmail.com">Copiar</button>
+          </li>
+          <li>
+            <a class="contact-item" href="https://www.linkedin.com/in/LucasAssmann" target="_blank" rel="noreferrer">
+              <img src="images/linkedin.png" alt="" width="22" height="22" />
+              <span><strong>LinkedIn</strong><span>in/LucasAssmann</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="contact-item" href="https://github.com/lucas-assmann" target="_blank" rel="noreferrer">
+              <img src="https://cdn.simpleicons.org/github/e5e5e5" alt="" width="22" height="22" />
+              <span><strong>GitHub</strong><span>lucas-assmann</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
     </section>
   </main>
 
@@ -206,6 +266,8 @@
     <p>© 2026 Lucas Assmann</p>
     <p><a href="https://github.com/lucas-assmann/Portfolio" target="_blank" rel="noreferrer">Código deste site</a></p>
   </footer>
+
+  <script src="graph.js" defer></script>
 </body>
 
 </html>
